@@ -1,19 +1,19 @@
 {
   "signos": {
-    "day": 14,
+    "day": 15,
     "pts": {
       "Gemini": 36,
-      "Libra": 39,
+      "Libra": 46,
       "Capricorn": 55,
-      "Taurus": 25,
+      "Taurus": 29,
       "Virgo": 39,
       "Aries": 31,
-      "Sagittarius": 36,
-      "Cancer": 44,
+      "Sagittarius": 46,
+      "Cancer": 49,
       "Leo": 30,
-      "Scorpio": 28,
-      "Aquarius": 56,
-      "Pisces": 29
+      "Scorpio": 31,
+      "Aquarius": 57,
+      "Pisces": 31
     }
   }
 }
